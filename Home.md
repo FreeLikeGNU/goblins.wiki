@@ -1,5 +1,5 @@
 Welcome to the goblins wiki!
-# MOBS_GOBLINS-MOD for MINETEST
+# GOBLINS MOD (Mobs Redo Addon) for MINETEST
 by FreeLikeGNU https://forum.minetest.net/viewtopic.php?f=9&t=13004 https://github.com/FreeLikeGNU/mobs_goblins
 based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
 
