@@ -3,67 +3,75 @@ Welcome to the goblins wiki!
 by FreeLikeGNU https://forum.minetest.net/viewtopic.php?f=9&t=13004 https://github.com/FreeLikeGNU/mobs_goblins
 based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
 
-This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground (below 1).
-## Existing Goblins:
+This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground (below 10).
+## Existing Goblins found as depth underground increases:
+
+* Snuffer Goblin
+  * spawns near group:stone 
+  * steals torches
 
 * Digger Goblin
- * spawns near group:stone and converts stone to air
- * steals torches
- * Non-aggressive unless punched
+  * spawns near group:stone and converts stone to air
+  * steals torches
+  * Non-aggressive unless punched
 
 * Cobble Goblin
- * spawns near group:stone and converts stone to mossycobble
- * Non-aggressive unless punched
+  * spawns near group:stone and converts stone to mossycobble
+  * Non-aggressive unless punched
+  * steals torches
+
+* Fungiler Goblin
+  * grows glowing fungus on mossycobble
+  * spawns only in area with mossycobble
 
 * Coal Goblin
- * Non-aggressive unless punched
- * spawns near coal ore 
- * steals torch nods from caves 
- * TODO: Mine coal exposed to air 
+  * Non-aggressive unless punched
+  * spawns near coal ore 
+  * steals torch nods from caves 
+  * Converts coal to traps
 
 * Iron Goblin
- * Non-aggressive unless punched
- * spawns near iron ore
- * TODO: Mine iron exposed to air 
+  * Non-aggressive unless punched
+  * spawns near iron ore
+  * converts iron to traps 
 
 * Gold Goblin
- * Non-aggressive unless punched
- * spawns near gold ore and mossycobble
- * TODO: Mine gold exposed to air
+  * Non-aggressive unless punched
+  * spawns near gold ore and mossycobble
+  * converts gold to traps
 
 * Diamond Goblin
- * spawns near diamond ore and mossycobble
- * aggressive, will attack if nearby
+  * spawns near diamond ore and mossycobble
+  * aggressive, will attack if nearby
 
 * Goblin King
- * spawns near mossycobble
- * aggressive, will attack if nearby
- * TODO spawn only in area with glowing fungus
+  * spawns near mossycobble
+  * aggressive, will attack if nearby
+  * TODO: spawns only in area with glowing fungus
+
 
 ## Planned Goblins:
 * TNT Goblin
- * converts coal nodes to TNT
+  * converts coal nodes to TNT
 
 * Berzerker Goblin
- * ignites TNT nodes
+  * ignites TNT nodes
 
-* Fungal Goblin
- * grows glowing fungus on mossycobble
 
 ## Other TODO tasks:
 * cleanup codebase, parametric spawning/attributes of goblins
- * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
- * a goblin_type parameter needs to be implemented 
+  * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
+  * a goblin_type parameter needs to be implemented 
 * goblin related creatures and flora
- * goblins that are comfortable (near a fair amount of mossycobble, well underground -50 or so) should cultivate foods that goblins like, mushrooms, molepigs, beefworms.   
- * There should be some pesky creatures such as large spiders, large cave rats, werechickens etc.
+  * goblins that are comfortable (near a fair amount of mossycobble, well underground -50 or so) should cultivate foods that goblins like, mushrooms, molepigs, beefworms.    
+* There should be some pesky creatures such as large spiders, large cave rats, werechickens etc.
 * goblin waterways/sewers underground
 * better sounds - COMPLETED
- * current pig sounds for goblins are sad.  Adventuretest game has good soundfx for goblins :smile:  
+  * current pig sounds for goblins are sad.  Adventuretest game has good soundfx for goblins :smile:  
 * model and animation improvements
- * Current model is ok, but stands a bit to straight
- * Model should be made for armor texture application
- * Animation could be more goblin like (sulking, shifty, sniffing about, sneaking, goblin dancings etc) and less player-like
+  * Current model is ok, but stands a bit to straight
+  * Model should be made for armor texture application
+  * Animation could be more goblin like (sulking, shifty, sniffing about, sneaking, goblin dancings etc) and less player-like
 * rework texture maps
  * I've run out of space using the current texture map based on player.  A refactor and larger texturemap may be needed.
 * goblin armor and wielding
