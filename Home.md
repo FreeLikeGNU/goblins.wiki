@@ -49,6 +49,10 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
   * aggressive, will attack if nearby
   * TODO: spawns only in area with glowing fungus
 
+* Goblin Dogs
+  * spawns near mossycobble
+  * aggressive if attacked
+  * tameable with bones
 
 ## Planned Goblins:
 * TNT Goblin
