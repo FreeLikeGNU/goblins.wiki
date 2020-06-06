@@ -80,10 +80,9 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
   * Current model is ok, but stands a bit to straight
   * Model should be made for armor texture application
   * Animation could be more goblin like (sulking, shifty, sniffing about, sneaking, goblin dancings etc) and less player-like
-* rework texture maps
- * I've run out of space using the current texture map based on player.  A refactor and larger texturemap may be needed.
-* goblin armor and wielding
- * duh!  goblins should be able to have some kind of rudimentary armor and weapons shown as they appear. Also wield tools during construction.
+  * rework texture maps
+  * I've run out of space using the current texture map based on player.  A refactor and larger texturemap may be needed.
+ * goblin armor and wielding - should be able to have some kind of rudimentary armor and weapons shown as they appear. Also wield tools during construction.
 * goblins acting as groups - WIP: goblins now defend each other and keep track of player interations
  * goblins should call for backup, run from player to goblin groups for ambush, build out lairs etc...
 * goblins creating traps - DONE thanks to Duane-r
