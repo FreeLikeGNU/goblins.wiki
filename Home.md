@@ -10,12 +10,12 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
   * spawns near group:stone 
   * steals torches
 
-* Digger Goblin
+* Cavedigger Goblin
   * spawns near group:stone and converts stone to air
   * steals torches
   * Non-aggressive unless punched
 
-* Cobble Goblin
+* Cobblemoss Goblin
   * spawns near group:stone and converts stone to mossycobble
   * Non-aggressive unless punched
   * steals torches
@@ -24,27 +24,32 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
   * grows glowing fungus on mossycobble
   * spawns only in area with mossycobble
 
-* Coal Goblin
-  * Non-aggressive unless punched
+* Coalbreath Goblin
+  * Non-aggressive unless punched or player wielding weapons
   * spawns near coal ore 
   * steals torch nods from caves 
   * Converts coal to traps
 
-* Iron Goblin
-  * Non-aggressive unless punched
+* Coppertooth Goblin
+  * Non-aggressive unless punched or player wielding weapons
+  * spawns near copper ore
+  * converts copper to traps 
+
+* Ironpick Goblin
+  * Non-aggressive unless punched or player wielding weapons
   * spawns near iron ore
   * converts iron to traps 
 
-* Gold Goblin
-  * Non-aggressive unless punched
+* Goldshiv Goblin
+  * Non-aggressive unless punched or player wielding weapons
   * spawns near gold ore and mossycobble
   * converts gold to traps
 
-* Diamond Goblin
+* Diamondagger Goblin
   * spawns near diamond ore and mossycobble
-  * aggressive, will attack if nearby
+  * aggressive, will attack if nearby 
 
-* Goblin King
+* Goblin Hoarder
   * spawns near mossycobble
   * aggressive, will attack if nearby
   * TODO: spawns only in area with glowing fungus
@@ -61,8 +66,7 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
 * Berzerker Goblin
   * ignites TNT nodes
 
-
-## Other TODO tasks:
+## Other tasks:
 * cleanup codebase, parametric spawning/attributes of goblins
   * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
   * a goblin_type parameter needs to be implemented 
@@ -80,11 +84,11 @@ This mod adds several Goblins to Minetest that should spawn near ore deposits or
  * I've run out of space using the current texture map based on player.  A refactor and larger texturemap may be needed.
 * goblin armor and wielding
  * duh!  goblins should be able to have some kind of rudimentary armor and weapons shown as they appear. Also wield tools during construction.
-* goblins acting as groups
+* goblins acting as groups - WIP: goblins now defend each other and keep track of player interations
  * goblins should call for backup, run from player to goblin groups for ambush, build out lairs etc...
-* goblins creating traps 
+* goblins creating traps - DONE thanks to Duane-r
  * nasty things triggered only by player (short drops, explosives, sprung spikes, etc)
-* goblins stealing things from players that are snuck up upon.
+* goblins stealing things from players that are snuck up upon. 
  * some goblins should be good at staying behind the player and attempt to steal something (there should be some way to clue players that this is about to happen)
 
 #License of Media Files:
