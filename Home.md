@@ -26,13 +26,14 @@ in your own mobs definition!
 these can also be defined in the settingtypes.txt
 * Goblin and Gobdog spawning is now configured from goblins_spawning.lua (at least until there is a way to easily change these with the setting menu :P )
 * A basic and optional (enabled in minetest setting menu) HUD is available
+* Goblins will quickly burrow to avoid light damage
 * tested with Minetest 5.2 and 5.30(dev)
 * based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
 
 Todo:
 * cleanup codebase, parametric spawning/attributes of goblins
-  * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
-  * a goblin_type parameter needs to be implemented 
+  * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned. Nearly DONE (with goblin templates)
+  * a goblin_type parameter needs to be implemented DONE
 * goblin related creatures and flora
   * goblins that are comfortable (near a fair amount of mossycobble, well underground -50 or so) should cultivate foods that goblins like: mushrooms (done), molepigs, beefworms.    
 * There should be some pesky creatures such as large spiders, large cave rats, werechickens etc.
