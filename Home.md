@@ -2,12 +2,12 @@ Welcome to the goblins wiki!
 # GOBLINS MOD (Mobs Redo Addon) for MINETEST
 by FreeLikeGNU 
 
-This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground (below 10).
+
 * forum: https://forum.minetest.net/viewtopic.php?f=9&t=13004
 * code :https://github.com/FreeLikeGNU/goblins
 * Minetest Content DB: https://content.minetest.net/packages/FreeLikeGNU/goblins/
 
-This mod adds several Goblins (and Goblin Dogs) to Minetest that should spawn near ore deposits or lairs underground.
+This mod adds several Goblins (and Goblin Dogs) to Minetest that spawn near ore deposits or lairs underground.
 
 * Goblins dig caves, destroy torches, create lairs, set traps, cultivate mushrooms and some are aggressive.
 * Gobdogs will roam caves, bury bones and other items in soft terrain, eat meats. Some Gobdogs are aggressive!
