@@ -1,76 +1,35 @@
 Welcome to the goblins wiki!
 # GOBLINS MOD (Mobs Redo Addon) for MINETEST
-by FreeLikeGNU https://forum.minetest.net/viewtopic.php?f=9&t=13004 https://github.com/FreeLikeGNU/mobs_goblins
-based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
+by FreeLikeGNU 
 
 This mod adds several Goblins to Minetest that should spawn near ore deposits or lairs underground (below 10).
-## Existing Goblins found as depth underground increases:
+* forum: https://forum.minetest.net/viewtopic.php?f=9&t=13004
+* code :https://github.com/FreeLikeGNU/goblins
+* Minetest Content DB: https://content.minetest.net/packages/FreeLikeGNU/goblins/
 
-* Snuffer Goblin
-  * spawns near group:stone 
-  * steals torches
+This mod adds several Goblins (and Goblin Dogs) to Minetest that should spawn near ore deposits or lairs underground.
 
-* Cavedigger Goblin
-  * spawns near group:stone and converts stone to air
-  * steals torches
-  * Non-aggressive unless punched
+* Goblins dig caves, destroy torches, create lairs, set traps, cultivate mushrooms and some are aggressive.
+* Gobdogs will roam caves, bury bones and other items in soft terrain, eat meats. Some Gobdogs are aggressive!
+* Basic trading with Goblins - the more you trade with a goblin, the more likely you will get things in return! 
+* Goblins have a territorial framework for location based interactions, if you trade with more Goblins of a territory
+  your trades will be easier! 
+* Harming goblins will negatively affect your trade with all gobins in a territory!  
+* If you brandish weapons (including axes) around a goblin it may decide to attack!
+* Goblins and Gobdogs will defend each other.  You can have them defend other mobs by simply
+adding to: 
+`on_spawn = function(self)`
+the following:
+`self.groups = {"goblin_friend", "gobdog_friend"}`
+in your own mobs definition!
+* There are many settings now accessible from the minetest menu -> "settings" tab -> "all settings" -> "mods" -> "goblins" list!
+these can also be defined in the settingtypes.txt
+* Goblin and Gobdog spawning is now configured from goblins_spawning.lua (at least until there is a way to easily change these with the setting menu :P )
+* A basic and optional (enabled in minetest setting menu) HUD is available
+* tested with Minetest 5.2 and 5.30(dev)
+* based on MOBS-MOD by PilzAdam, KrupnovPavel, Zeg9, TenPlus1 https://forum.minetest.net/viewtopic.php?f=9&t=9917
 
-* Cobblemoss Goblin
-  * spawns near group:stone and converts stone to mossycobble
-  * Non-aggressive unless punched
-  * steals torches
-
-* Fungiler Goblin
-  * grows glowing fungus on mossycobble
-  * spawns only in area with mossycobble
-
-* Coalbreath Goblin
-  * Non-aggressive unless punched or player wielding weapons
-  * spawns near coal ore 
-  * steals torch nods from caves 
-  * Converts coal to traps
-
-* Coppertooth Goblin
-  * Non-aggressive unless punched or player wielding weapons
-  * spawns near copper ore
-  * converts copper to traps 
-
-* Ironpick Goblin
-  * Non-aggressive unless punched or player wielding weapons
-  * spawns near iron ore
-  * converts iron to traps 
-
-* Goldshiv Goblin
-  * Non-aggressive unless punched or player wielding weapons
-  * spawns near gold ore and mossycobble
-  * converts gold to traps
-
-* Diamondagger Goblin
-  * spawns near diamond ore and mossycobble
-  * aggressive, will attack if nearby 
-
-* Goblin Hoarder
-  * spawns near mossycobble
-  * aggressive, will attack if nearby
-  * TODO: spawns only in area with glowing fungus
-
-* Goblin Dogs
-  * spawns near mossycobble
-  * aggressive if attacked
-  * tameable with bones
-
-## Planned Goblins:
-* Goblin Thumper
-  * plays drums and starts a dance circle
-* Goblin Spear flinger
-  * Will be spawned if "Spears" mod is active
-* TNT Goblin
-  * converts coal nodes to TNT
-
-* Berzerker Goblin
-  * ignites TNT nodes
-
-## Other tasks:
+Todo:
 * cleanup codebase, parametric spawning/attributes of goblins
   * currently the goblins lua is large and cludgy.  Idealy there will be one mobs_goblins:goblin mob registered, but it will take on appearance and attributes based on environmental factors where it is spawned.
   * a goblin_type parameter needs to be implemented 
