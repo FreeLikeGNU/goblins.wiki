@@ -4,7 +4,7 @@ by FreeLikeGNU
 
 
 * forum: https://forum.minetest.net/viewtopic.php?f=9&t=13004
-* code :https://gitlab.com/freelikegnu/goblins
+* code: https://gitlab.com/freelikegnu/goblins
   (github repository is now deprecated to be archived)
 * Minetest Content DB: https://content.minetest.net/packages/FreeLikeGNU/goblins/
 
